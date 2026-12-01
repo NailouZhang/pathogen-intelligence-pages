@@ -44,8 +44,8 @@
     "name_zh": "基孔肯雅病毒",
     "name_en": "Chikungunya virus",
     "issue_date": "2026-12-01",
-    "papers": 49,
-    "news": 3,
+    "papers": 50,
+    "news": 5,
     "day": "tuesday",
     "cover": "profiles/chikungunya_virus/assets/cover.jpg"
   },
@@ -54,8 +54,8 @@
     "name_zh": "尼帕病毒",
     "name_en": "Nipah virus",
     "issue_date": "2026-12-01",
-    "papers": 5,
-    "news": 1,
+    "papers": 8,
+    "news": 2,
     "day": "tuesday",
     "cover": "profiles/nipah_virus/assets/cover.jpg"
   },
