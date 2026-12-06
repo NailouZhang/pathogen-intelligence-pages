@@ -183,9 +183,9 @@
     "profile_id": "human_enterovirus",
     "name_zh": "人肠道病毒",
     "name_en": "Human enteroviruses",
-    "issue_date": "2026-11-29",
-    "papers": 5,
-    "news": 1,
+    "issue_date": "2026-12-06",
+    "papers": 11,
+    "news": 0,
     "day": "sunday",
     "cover": "profiles/human_enterovirus/assets/cover.jpg"
   },
@@ -193,8 +193,8 @@
     "profile_id": "human_adenovirus",
     "name_zh": "人腺病毒",
     "name_en": "Human adenoviruses",
-    "issue_date": "2026-11-29",
-    "papers": 17,
+    "issue_date": "2026-12-06",
+    "papers": 16,
     "news": 1,
     "day": "sunday",
     "cover": "profiles/human_adenovirus/assets/cover.jpg"
@@ -203,9 +203,9 @@
     "profile_id": "rabies_virus",
     "name_zh": "狂犬病病毒",
     "name_en": "Rabies virus",
-    "issue_date": "2026-11-29",
-    "papers": 23,
-    "news": 6,
+    "issue_date": "2026-12-06",
+    "papers": 32,
+    "news": 27,
     "day": "sunday",
     "cover": "profiles/rabies_virus/assets/cover.jpg"
   }
