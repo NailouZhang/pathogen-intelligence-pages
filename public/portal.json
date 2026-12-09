@@ -65,7 +65,7 @@
     "name_en": "Respiratory syncytial virus",
     "issue_date": "2026-12-09",
     "papers": 42,
-    "news": 21,
+    "news": 25,
     "day": "wednesday",
     "cover": "profiles/respiratory_syncytial_virus/assets/cover.jpg"
   },
@@ -75,7 +75,7 @@
     "name_en": "Norovirus",
     "issue_date": "2026-12-09",
     "papers": 9,
-    "news": 25,
+    "news": 27,
     "day": "wednesday",
     "cover": "profiles/norovirus/assets/cover.jpg"
   },
@@ -85,7 +85,7 @@
     "name_en": "Ebola viruses",
     "issue_date": "2026-12-09",
     "papers": 15,
-    "news": 22,
+    "news": 27,
     "day": "wednesday",
     "cover": "profiles/ebola_viruses/assets/cover.jpg"
   },
