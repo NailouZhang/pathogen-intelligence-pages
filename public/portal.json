@@ -104,7 +104,7 @@
     "name_zh": "人偏肺病毒",
     "name_en": "Human metapneumovirus",
     "issue_date": "2026-12-10",
-    "papers": 5,
+    "papers": 6,
     "news": 1,
     "day": "thursday",
     "cover": "profiles/human_metapneumovirus/assets/cover.jpg"
@@ -114,7 +114,7 @@
     "name_zh": "发热伴血小板减少综合征病毒",
     "name_en": "Severe fever with thrombocytopenia syndrome virus",
     "issue_date": "2026-12-10",
-    "papers": 4,
+    "papers": 5,
     "news": 2,
     "day": "thursday",
     "cover": "profiles/sftsv/assets/cover.jpg"
