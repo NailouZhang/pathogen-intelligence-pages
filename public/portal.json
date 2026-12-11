@@ -125,7 +125,7 @@
     "name_en": "Hepatitis B virus",
     "issue_date": "2026-12-11",
     "papers": 50,
-    "news": 13,
+    "news": 28,
     "day": "friday",
     "cover": "profiles/hepatitis_b_virus/assets/cover.jpg"
   },
@@ -135,7 +135,7 @@
     "name_en": "Avian influenza A viruses",
     "issue_date": "2026-12-11",
     "papers": 26,
-    "news": 32,
+    "news": 31,
     "day": "friday",
     "cover": "profiles/avian_influenza/assets/cover.jpg"
   },
@@ -145,7 +145,7 @@
     "name_en": "Hantaviruses",
     "issue_date": "2026-12-11",
     "papers": 11,
-    "news": 4,
+    "news": 3,
     "day": "friday",
     "cover": "profiles/hantavirus/assets/cover.jpg"
   },
