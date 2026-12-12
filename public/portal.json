@@ -155,7 +155,7 @@
     "name_en": "Human papillomaviruses",
     "issue_date": "2026-12-12",
     "papers": 50,
-    "news": 25,
+    "news": 27,
     "day": "saturday",
     "cover": "profiles/human_papillomavirus/assets/cover.jpg"
   },
@@ -164,8 +164,8 @@
     "name_zh": "麻疹病毒",
     "name_en": "Measles virus",
     "issue_date": "2026-12-12",
-    "papers": 27,
-    "news": 31,
+    "papers": 29,
+    "news": 49,
     "day": "saturday",
     "cover": "profiles/measles_virus/assets/cover.jpg"
   },
@@ -174,7 +174,7 @@
     "name_zh": "沙粒病毒科",
     "name_en": "Arenaviridae",
     "issue_date": "2026-12-12",
-    "papers": 10,
+    "papers": 12,
     "news": 1,
     "day": "saturday",
     "cover": "profiles/arenaviridae/assets/cover.jpg"
