@@ -4,7 +4,7 @@
     "name_zh": "SARS-CoV-2",
     "name_en": "Severe acute respiratory syndrome coronavirus 2",
     "issue_date": "2026-12-14",
-    "papers": 47,
+    "papers": 50,
     "news": 2,
     "day": "monday",
     "cover": "profiles/sars_cov_2/assets/cover.jpg"
@@ -14,8 +14,8 @@
     "name_zh": "猴痘病毒（Mpox病毒）",
     "name_en": "Mpox virus",
     "issue_date": "2026-12-14",
-    "papers": 33,
-    "news": 33,
+    "papers": 34,
+    "news": 38,
     "day": "monday",
     "cover": "profiles/mpox_virus/assets/cover.jpg"
   },
