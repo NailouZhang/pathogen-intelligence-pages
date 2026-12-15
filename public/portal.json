@@ -34,8 +34,8 @@
     "name_zh": "季节性流感病毒",
     "name_en": "Seasonal influenza viruses",
     "issue_date": "2026-12-15",
-    "papers": 36,
-    "news": 15,
+    "papers": 39,
+    "news": 12,
     "day": "tuesday",
     "cover": "profiles/seasonal_influenza/assets/cover.jpg"
   },
@@ -54,8 +54,8 @@
     "name_zh": "尼帕病毒",
     "name_en": "Nipah virus",
     "issue_date": "2026-12-15",
-    "papers": 19,
-    "news": 43,
+    "papers": 20,
+    "news": 26,
     "day": "tuesday",
     "cover": "profiles/nipah_virus/assets/cover.jpg"
   },
