@@ -34,8 +34,8 @@
     "name_zh": "季节性流感病毒",
     "name_en": "Seasonal influenza viruses",
     "issue_date": "2026-12-22",
-    "papers": 33,
-    "news": 30,
+    "papers": 34,
+    "news": 25,
     "day": "tuesday",
     "cover": "profiles/seasonal_influenza/assets/cover.jpg"
   },
@@ -45,7 +45,7 @@
     "name_en": "Chikungunya virus",
     "issue_date": "2026-12-22",
     "papers": 50,
-    "news": 7,
+    "news": 4,
     "day": "tuesday",
     "cover": "profiles/chikungunya_virus/assets/cover.jpg"
   },
@@ -55,7 +55,7 @@
     "name_en": "Nipah virus",
     "issue_date": "2026-12-22",
     "papers": 17,
-    "news": 28,
+    "news": 9,
     "day": "tuesday",
     "cover": "profiles/nipah_virus/assets/cover.jpg"
   },
